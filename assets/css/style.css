@@ -1,0 +1,132 @@
+:root {
+    --primary-color: #2563eb;
+    --primary-dark: #1e40af;
+    --accent-color: #0ea5e9;
+    --surface-bg: #f4f7fb;
+    --card-border: #e2e8f0;
+    --text-main: #0f172a;
+    --text-muted: #64748b;
+}
+
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: var(--surface-bg);
+    color: var(--text-main);
+}
+
+.bg-primary-gradient {
+    background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+}
+
+.brand-icon {
+    width: 34px;
+    height: 34px;
+    background-color: rgba(255, 255, 255, 0.18);
+    font-size: 1.1rem;
+}
+
+.navbar-nav .nav-link {
+    border-radius: 0.5rem;
+    padding: 0.5rem 0.9rem !important;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.16);
+    color: #ffffff !important;
+}
+
+/* Hero / Welcome Section */
+.hero-section {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 55%, #2563eb 100%);
+    color: #ffffff;
+    border-radius: 1rem;
+    padding: 3.5rem 2rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-badge {
+    background-color: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    color: #e0f2fe;
+    font-size: 0.85rem;
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.feature-card,
+.content-card {
+    background: #ffffff;
+    border: 1px solid var(--card-border);
+    border-radius: 1rem;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
+}
+
+.feature-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 0.75rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+}
+
+/* Forms */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.18);
+}
+
+.gender-group.is-invalid-group {
+    border: 1px solid #dc3545;
+    border-radius: 0.5rem;
+    padding: 0.5rem 0.75rem;
+    background-color: #fff5f5;
+}
+
+.gender-group.is-valid-group {
+    border: 1px solid #198754;
+    border-radius: 0.5rem;
+    padding: 0.5rem 0.75rem;
+    background-color: #f4fbf7;
+}
+
+/* Table */
+.table thead th {
+    background-color: #f8fafc;
+    color: #334155;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    border-bottom: 2px solid var(--card-border);
+    white-space: nowrap;
+}
+
+.table tbody td {
+    vertical-align: middle;
+}
+
+/* Footer */
+.site-footer {
+    background-color: #0f172a;
+}
+
+@media (max-width: 576px) {
+    .hero-section {
+        padding: 2.25rem 1.25rem;
+    }
+}
